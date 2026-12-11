@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cổng Khoa học – Đào tạo | Viện ARiHA – Bệnh viện Thống Nhất</title>
+  <meta name="description" content="Cổng truy cập chung các ứng dụng nghiên cứu khoa học và đào tạo của Viện ARiHA, Bệnh viện Thống Nhất." />
+  <link rel="icon" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Dải trên cùng: liên hệ nhanh -->
+  <div class="dai-tren">
+    <div class="khung">
+      <span>Viện Nghiên cứu Ứng dụng Khoa học Sức khỏe và Lão hóa</span>
+      <span class="an-dt"><i data-bt="ph-envelope"></i>ariha@bvtn.edu.vn</span>
+    </div>
+  </div>
+
+  <!-- Đầu trang: logo + tên đơn vị + menu -->
+  <header class="dau-trang">
+    <div class="khung">
+      <a class="thuong-hieu" href="./">
+        <img src="assets/logo-bvtn.png" alt="Logo Bệnh viện Thống Nhất" />
+        <img src="assets/logo-ariha.png" alt="Logo Viện ARiHA" />
+        <span>
+          <small>Bệnh viện Thống Nhất · Viện ARiHA</small>
+          <b>Cổng Khoa học – Đào tạo</b>
+        </span>
+      </a>
+      <nav class="menu" aria-label="Menu chính">
+        <a href="#ung-dung" class="dang-chon">Ứng dụng</a>
+        <a href="#viec-can-lam">Việc cần làm <span class="huy-hieu nho" data-tong hidden></span></a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Khối chào -->
+  <section class="hero">
+    <div class="khung">
+      <div>
+        <p class="nhan-tren">Một nơi — mọi ứng dụng</p>
+        <h1>Nghiên cứu khoa học &amp; Đào tạo liên tục</h1>
+        <p class="mo-ta">Truy cập nhanh các hệ thống đăng ký, quản lý đề tài, hội thảo và CME. Con số
+          <span class="huy-hieu nho">1</span> màu đỏ cho biết bạn đang có việc cần xử lý.</p>
+      </div>
+      <a class="the-tong" href="#viec-can-lam">
+        <i data-bt="ph-bell"></i>
+        <span><b data-tong-so>–</b> việc cần làm</span>
+        <small data-tong-ghi-chu>Đang kiểm tra…</small>
+      </a>
+    </div>
+  </section>
+
+  <main class="khung">
+    <p class="canh-bao-minh-hoa" role="note">
+      <i data-bt="ph-warning-circle"></i>
+      <span>Bản xem thử: số việc trên trang đang là <b>dữ liệu minh hoạ</b>, chưa nối với tài khoản thật.</span>
+    </p>
+
+    <section id="ung-dung" aria-labelledby="tieu-de-lam-viec">
+      <h2 id="tieu-de-lam-viec" class="tieu-de-muc">Quản lý đề tài</h2>
+      <div class="luoi" data-nhom="lam-viec"></div>
+
+      <h2 class="tieu-de-muc">Tra cứu</h2>
+      <div class="luoi" data-nhom="tra-cuu"></div>
+    </section>
+
+    <section id="viec-can-lam" class="khoi-viec" aria-labelledby="tieu-de-viec">
+      <h2 id="tieu-de-viec" class="tieu-de-muc">Việc cần làm <span class="huy-hieu" data-tong hidden></span></h2>
+      <ol class="ds-viec" data-ds-viec></ol>
+    </section>
+  </main>
+
+  <footer id="lien-he" class="chan-trang">
+    <div class="khung">
+      <div>
+        <b>Viện Nghiên cứu Ứng dụng Khoa học Sức khỏe và Lão hóa (ARiHA)</b>
+        <p>Bệnh viện Thống Nhất</p>
+      </div>
+      <div>
+        <p><i data-bt="ph-envelope"></i>ariha@bvtn.edu.vn</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bieu-tuong.js"></script>
+  <script src="ung-dung.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
